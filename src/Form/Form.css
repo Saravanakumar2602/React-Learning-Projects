@@ -1,0 +1,31 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+
+table{
+    border: 2px solid black;
+    border-radius: 5px;
+    table-layout: fixed;
+    border-collapse: collapse;
+     
+}
+
+table td{
+    width: 200px; 
+    border: 1px solid black;
+    padding: 10px;
+}
+
+table td:first-child{
+    font-weight: bold;
+    
+}
+
+form{
+    display: flex;
+    margin-top: 20px;
+    flex-direction: column;
+    width: 300px; 
+    gap:20px;
+}
